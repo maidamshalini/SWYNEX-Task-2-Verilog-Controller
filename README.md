@@ -30,3 +30,10 @@ The design was simulated using EDA Playground with Icarus Verilog.
 
 ## Internship
 SWYNEX Technologies – VLSI Design Internship
+
+## Submission
+
+- Verilog design source uploaded.
+- Testbench uploaded.
+- Simulation completed successfully using EDA Playground.
+- README documentation added.
