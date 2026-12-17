@@ -28,3 +28,5 @@ The design was simulated using EDA Playground with Icarus Verilog.
 - EDA Playground
 - Icarus Verilog
 
+## Internship
+SWYNEX Technologies – VLSI Design Internship
